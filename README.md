@@ -1,11 +1,10 @@
-**Hello World** 👋
+**Hello World** 🌐
 
-I'm just your friendly neighborhood engineer:<br/>
-- **ECE + BME student at Carnegie Mellon**<br/>
-- **SoC Designer and previous Vision Pro SWE at [ Apple](https://github.com/apple)**<br/>
-- **Avionics Lead for [Carnegie Mellon Rocket Command](https://rocketcommand.org)**
-- **Research Mentor and Laboratory Teaching Assistant at the [Hacker Fab](https://docs.hackerfab.org/hacker-fab-space) @ CMU**
-- **Creator of [the Campus app](https://apps.apple.com/us/app/cps-campus/id1526211585)**<br/>
-- **Founder of the [Innovation Team](https://github.com/cps-innovation-team) @ CPS**<br/>
+I'm just your friendly neighborhood engineer:
+- **ECE + BME student at Carnegie Mellon**
+- **SoC Design, prev Vision Pro SW at [ Apple](https://github.com/apple)**
+- **Director of Avionics for [Carnegie Mellon Rocket Command](https://rocketcommand.org)**
+- **Researcher & Laboratory Teaching Assistant at the [Hacker Fab](https://docs.hackerfab.org/hacker-fab-space) @ CMU**
+- **Creator of [the Campus app](https://github.com/R-Malik/cps-campus-2024) and founder of the Innovation Team @ CPS**
 
-Feel free to message me on [LinkedIn](https://linkedin.com/in/rahimmalik1)
+Feel free to message me on [LinkedIn](https://linkedin.com/in/rahimmalik1) though I am not open to consulting.
